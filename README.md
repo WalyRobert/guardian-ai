@@ -1,3 +1,5 @@
+![Guardian AI](guardian-ai-banner.jpeg)
+
 # GuardianAI
 
 ## Escolha de provedor e chave por aba
